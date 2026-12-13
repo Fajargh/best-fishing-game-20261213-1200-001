@@ -1,0 +1,10 @@
+/* Dawnline page shell: the lake fills the window, the interface lives on the canvas edges. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #0b1c2c; overflow: hidden; }
+body { font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #17384f 0%, #0b1c2c 62%, #06121e 100%); }
+#lake { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+  display: block; cursor: crosshair; touch-action: none;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55); border-radius: 6px; }
+#fallback { display: none; color: #dcebf2; }
